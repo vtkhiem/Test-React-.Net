@@ -1,0 +1,18 @@
+# --- NET Core rác ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# --- Node / React rác ---
+node_modules/
+dist/
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# --- Hệ điều hành rác ---
+Thumbs.db
+Desktop.ini

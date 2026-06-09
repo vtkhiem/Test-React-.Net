@@ -1,0 +1,81 @@
+/* --- TOÀN CỤC & RESET (Giữ nguyên) --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: #34495e;
+  margin: 20px 0 10px 0;
+}
+
+/* --- HỆ THỐNG CÁC Ô INPUT & FORM (Giữ nguyên) --- */
+input[type="text"],
+input[type="date"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background-color: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+/* ========================================== */
+/* XÓA BỎ TOÀN BỘ ĐỐNG HACK BUTTON, TABLE,    */
+/* PAGINATION CŨ DƯỚI ĐÂY VÀ THAY BẰNG MODAL  */
+/* ========================================== */
+
+/* Giữ lại cái hiệu ứng Modal Animation này vì nó đang chạy mượt */
+div[style*="position: fixed"] {
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease-out;
+}
+
+div[style*="background-color: white"] {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: slideUp 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
